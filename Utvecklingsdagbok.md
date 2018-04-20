@@ -11,3 +11,19 @@ Det va svårt att förstå vad spritesheet innebar.
 
 ## Vad ska du göra nästa gång?
 Nästa gång ska jag se om mina layouts blir godkända av min studybuddy och sen ska jag eventuellt börja på layout-html koden och infoga ett gridsystem.
+
+# 2018-04-20
+## Vad har jag gjort idag
+* Skissat om mina layouts för de följde inte planeringsbeskrivingen. Nu är de mer utvecklade med utmätta gridsystem.
+* Skissat om mobilanpassningen och ändrat konceptet för navbaren.
+* Fått mina layouts av studtbuddy.
+* Jag han inte längre för jag hade muntligt NP i engelska.
+* Placerat mina gamla layouts i en egen map "utdaterade layouts".
+
+
+## Vad har du lärt dig/vad va svårt?
+Svårt att tänka ut vilka bra mått sidan skulle ha för att den skulle bli snygg i mobilen.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag skriva klart planeringen och börja med html och css för layout html filen.
+
