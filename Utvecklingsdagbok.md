@@ -27,3 +27,15 @@ Svårt att tänka ut vilka bra mått sidan skulle ha för att den skulle bli sny
 ## Vad ska du göra nästa gång?
 Nästa gång ska jag skriva klart planeringen och börja med html och css för layout html filen.
 
+# 2018-04-22
+## Vad har jag gjort idag
+* Skrivit klart planeringen eftersom jag inte hann sist.
+
+
+## Vad har du lärt dig/vad va svårt?
+Lite svårt att formulera hur jag ville använda domskriptet.
+
+## Vad ska du göra nästa gång?
+Jag ska  börja på layout-html koden och infoga ett gridsystem.
+
+
