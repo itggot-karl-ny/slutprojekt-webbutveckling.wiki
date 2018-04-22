@@ -29,7 +29,7 @@ Nästa gång ska jag skriva klart planeringen och börja med html och css för l
 
 # 2018-04-22
 ## Vad har jag gjort idag
-* Skrivit klart planeringen eftersom jag inte hann sist.
+* Skrivit klart planeringen eftersom jag inte hann sist p.g.a NP.
 
 
 ## Vad har du lärt dig/vad va svårt?
