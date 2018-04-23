@@ -38,4 +38,21 @@ Lite svårt att formulera hur jag ville använda domskriptet.
 ## Vad ska du göra nästa gång?
 Jag ska  börja på layout-html koden och infoga ett gridsystem.
 
+# 2018-04-23
+## Vad har jag gjort idag
+* skrivit basen till layout html filen
+* skapat nav, header, main, footer etc
+* gjort en css-fil och lagt in färdiga ikoner, titel, färger, grid-system
+* gjort ett fungerande javascript så att det nu går att klicka på pilen för att få domskriptet
+* när man hovrar över naven ändras bakgrundsfärg
+* Hover över olika items i domskript ändras färger
+
+
+## Vad har du lärt dig/vad va svårt?
+Det va svårt att få pilen centrerad samtidigt som att domskriptet skulla ha rätt position. Det va också svårt att få javascriptet att fungera över hela gridet och inte bara ikonen.
+
+## Vad ska du göra nästa gång?
+Ska försöka få en animering när domskriptet pushas fram.
+
+
 
