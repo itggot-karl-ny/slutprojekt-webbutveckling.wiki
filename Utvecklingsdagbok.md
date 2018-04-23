@@ -52,7 +52,7 @@ Jag ska  börja på layout-html koden och infoga ett gridsystem.
 Det va svårt att få pilen centrerad samtidigt som att domskriptet skulla ha rätt position. Det va också svårt att få javascriptet att fungera över hela gridet och inte bara ikonen.
 
 ## Vad ska du göra nästa gång?
-Ska försöka få en animering när domskriptet pushas fram.
+Ska försöka få en animering när domskriptet pushas fram. Jag ska också konvertera allt till stasis så fort layouten är klar.
 
 
 
