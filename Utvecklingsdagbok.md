@@ -60,8 +60,13 @@ Ska försöka få en animering när domskriptet pushas fram. Jag ska också konv
 * hovers har nu en transistion
 * Transparent bakgrund i main när man klickar på domskriptet.
 
+**Edit 2**
+* Animerad meny
+* tog bort grid på meny
+* tog bort bakgrunds-fade samt javaskript fades
+
 ## Vad har du lärt dig/vad va svårt?
-Det va svårt att få bakgrunden på main att vara transparent.
+Det va svårt att få bakgrunden på main att vara transparent. Det va svårt att få menyn anpassad till sidn på ett fungerande sätt.
 
 ## Vad ska du göra nästa gång?
 Jag ska också konvertera allt till stasis .
