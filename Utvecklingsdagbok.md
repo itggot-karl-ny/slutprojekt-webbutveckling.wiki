@@ -54,5 +54,17 @@ Det va svårt att få pilen centrerad samtidigt som att domskriptet skulla ha r�
 ## Vad ska du göra nästa gång?
 Ska försöka få en animering när domskriptet pushas fram. Jag ska också konvertera allt till stasis så fort layouten är klar.
 
+# 2018-04-25
+## Vad har jag gjort idag
+* Lagt till så bakgrunden fadas när man klickar på domskriptet (en animation)
+* hovers har nu en transistion
+* Transparent bakgrund i main när man klickar på domskriptet.
+
+## Vad har du lärt dig/vad va svårt?
+Det va svårt att få bakgrunden på main att vara transparent.
+
+## Vad ska du göra nästa gång?
+Jag ska också konvertera allt till stasis .
+
 
 
