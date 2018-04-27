@@ -71,5 +71,20 @@ Det va svårt att få bakgrunden på main att vara transparent. Det va svårt at
 ## Vad ska du göra nästa gång?
 Jag ska också konvertera allt till stasis .
 
+# 2018-04-27
+## Vad har jag gjort idag
+* konverterat till stasis
+* letat efter relevanta bilder
+* photoshoppat med lagermaskar
+* lagt in artikel och bild element i index html
+
+
+## Vad har du lärt dig/vad va svårt?
+Det va svårt att få bilderna i ps att hamna i varandra samt att rotera en enskild lagermask.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag photoshoppa klart mina bilder och kanske börja med videosidan för desktop.
+
+
 
 
