@@ -85,6 +85,21 @@ Det va svårt att få bilderna i ps att hamna i varandra samt att rotera en ensk
 ## Vad ska du göra nästa gång?
 Nästa gång ska jag photoshoppa klart mina bilder och kanske börja med videosidan för desktop.
 
+# 2018-05-03
+## Vad har jag gjort idag
+* Photoshopat med massa olika bilder och lagermaskar
+* Justerat kontrast på vissa bilder i ps
+* Lagt in olika former på bilden i ps
+* Lagt in rätt storleksvärden på index desktop
+* infogat index desktop bilden på indexsidan
+
+
+## Vad har du lärt dig/vad va svårt?
+Ringarna var svåra att få till i photoshop då tjockleken va för liten. Jag löste problemet genom att jobba från en färdig cirkel istället och med hjälp av lagermasker göra det till en ring.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag börja med videosidan/göra mina egna ikoner i photoshop med hjälp av former och konvertera till spritesheet.
+
 
 
 
