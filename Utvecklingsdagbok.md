@@ -100,6 +100,18 @@ Ringarna var svåra att få till i photoshop då tjockleken va för liten. Jag l
 ## Vad ska du göra nästa gång?
 Nästa gång ska jag börja med videosidan/göra mina egna ikoner i photoshop med hjälp av former och konvertera till spritesheet.
 
+# 2018-05-04
+## Vad har jag gjort idag
+* finjusterat desktopbilden då jag hade missat att markera bort en bit på bilden.
+* gjort article, div och h2 element för videosidan.
+* länkat in rätt youtube video och lagt in dem på rätt position. 
+
+## Vad har du lärt dig/vad va svårt?
+Youtube-videorna funkade inte på firefox web-developer men de funkade i chrome. Det va väldigt svårt att inte förstå varför det inte funkade, men antagligen var det ett bug eftersom det funkade i vanliga firefox. 
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag börja på info-sidan och lägga in en article, samt googlemaps.
+
 
 
 
