@@ -113,5 +113,21 @@ Youtube-videorna funkade inte på firefox web-developer men de funkade i chrome.
 Nästa gång ska jag börja på info-sidan och lägga in en article, samt googlemaps.
 
 
+# 2018-05-17
+## Vad har jag gjort idag
+* lagt in artikel, bild och googlemaps karta på info desktop
+* Hämtat en api key för googlemaps
+* lagt in ny javascript för googlemaps ska funka och ändrat namn på javaskript filen
+* Gjort klart grid-systemet för mobilen
+* Positionerat nav, header, main, footer i mobil samt ändrat antal rows på main.
+* Gjort en indexbild i mindre storlek för mobilen
+
+## Vad har du lärt dig/vad va svårt?
+Det va svårt att få min nav att fungera på mobilen eftersom den inte följer samma system som för desktop. Det va också svårt att få mina bilder att fungera för vardera desktop och mobil när jag använde display none.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag försöka lösa min nav för mobil och om jag hinner försöka lösa problemet med mina olika bilder för desktop och mobil
+
+
 
 
