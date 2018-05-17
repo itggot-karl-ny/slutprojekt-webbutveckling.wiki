@@ -10,6 +10,9 @@ De tre olika sidtyperna kommer vara:
 ## 2. Skisser
 * https://github.com/itggot-karl-ny/slutprojekt-webbutveckling/blob/master/slutprojekt/misc/Desktop%20layout.JPG
 * https://github.com/itggot-karl-ny/slutprojekt-webbutveckling/blob/master/slutprojekt/misc/Mobil%20layouts.JPG
+På mobilanpassade sidan har main 8 rows
+***
+
 
 
 ## 3. Domskript
