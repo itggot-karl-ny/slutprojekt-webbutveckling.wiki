@@ -129,5 +129,18 @@ Det va svårt att få min nav att fungera på mobilen eftersom den inte följer 
 Nästa gång ska jag försöka lösa min nav för mobil och om jag hinner försöka lösa problemet med mina olika bilder för desktop och mobil
 
 
+# 2018-05-18
+## Vad har jag gjort idag
+* fixat index sidan till mobil
+* börjat med videosidan till mobil
+* försökt fixa min mobil nav
+
+## Vad har du lärt dig/vad va svårt?
+Det va svårt att få min nav att fungera på mobilen så jag bestämde mig att jobba på sidorna så länge. Det va svårt att få korrekt grid-system på video sidan eftersom den automatiskt bytte mainen till 10 columns.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag göra klart videosidan för mobil och påbörja mobilsidan för info.
+
+
 
 
