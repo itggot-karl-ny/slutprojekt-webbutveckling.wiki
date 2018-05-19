@@ -13,6 +13,8 @@ De tre olika sidtyperna kommer vara:
  
 P̶å̶ ̶m̶o̶b̶i̶l̶a̶n̶p̶a̶s̶s̶a̶d̶e̶ ̶s̶i̶d̶a̶n̶ ̶h̶a̶r̶ ̶m̶a̶i̶n̶ ̶8̶ ̶r̶o̶w̶s̶. Det räckte inte för att alla videos om de skulle uppta 2 rows var inklusive mellanrum. Därför har jag ändrat skissen för main till 14 rows på mobilanpassningnen.
 
+ ̶P̶å̶ ̶i̶n̶f̶o̶-̶s̶i̶d̶a̶n̶ ̶f̶i̶n̶n̶s̶ ̶e̶n̶ ̶b̶i̶l̶d̶. För att använda spritesheet adderade jag en bild på info-sidan. Nu finns en bild på itgymnasiets logo och en bild på byggnaden i en spriteshhet för både desktop och mobil.
+
 
 
 ## 3. Domskript
