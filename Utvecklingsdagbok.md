@@ -141,6 +141,21 @@ Det va svårt att få min nav att fungera på mobilen så jag bestämde mig att 
 ## Vad ska du göra nästa gång?
 Nästa gång ska jag göra klart videosidan för mobil och påbörja mobilsidan för info.
 
+# 2018-05-19
+## Vad har jag gjort idag
+* fixat klart videosidan till mobil
+* ändrat måtten på videostorleken
+* gjort klart infosidan till mobil
+* Korigerat infosidan med bilder då jag infogat en ny bild för att använda spritesheet
+* Infogat spritesheet för desktop och mobil
+* ändrat storlek på vissa bilder 
+
+## Vad har du lärt dig/vad va svårt?
+Det va svårt att hitta felet med videosen men jag hade glömt att de låg under klassen art så därför blev måtten först fel. Det va också svårt att hitta var felet låg i en lista som inte visades men det löste jag genom att inspektera elementen som inte syntes i html.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag försöka fixa min nav för mobilen.
+
 
 
 
