@@ -22,4 +22,4 @@ Domskripten på desktop kommer ta fram länkar till mer fakta på andra hemsidor
 I mobilen kommer det ta fram en nav bar som också animeras fram.
 
 ## 4. Bildbehandling
-Jag kommer på "hem" sidan göra en bild på DNA som kommer innehålla flera bilder med texter. Vissa av bilderna kommer att beskäras med olika Ps-verktyg och det kommer finnas etiketter på bilden.
+Jag kommer på "hem" sidan göra en bild på DNA som kommer innehålla flera bilder med olika cirklar, ringar och linjer. Vissa av bilderna kommer att beskäras med olika Ps-verktyg så att det som inte ska ingå i bilden blir osynligt..
