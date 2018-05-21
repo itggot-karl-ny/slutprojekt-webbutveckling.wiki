@@ -156,6 +156,17 @@ Det va svårt att hitta felet med videosen men jag hade glömt att de låg under
 ## Vad ska du göra nästa gång?
 Nästa gång ska jag försöka fixa min nav för mobilen.
 
+# 2018-05-21
+## Vad har jag gjort idag
+* Lagt in en ikon för mobil-naven som inte visas för desktop
+* Lagt in en bar 2 som innehåller mobil naven.
+* Infogat en animation så naven flyttad i sidled med hjälp av javascript och css animationer.
+
+## Vad har du lärt dig/vad va svårt?
+Det va svårt att förstå att få navven att inte täcka högerfälltet när javaskriptet aktiverades men det löste jag genom att ändra bredden och padding.
+
+## Vad ska du göra nästa gång?
+Jag är så gott som klar men det jag kan göra är att kanske lägga in en animation på hamburger menyn och lägga till en hover på hamburgerikonen.
 
 
 
