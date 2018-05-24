@@ -166,7 +166,18 @@ Nästa gång ska jag försöka fixa min nav för mobilen.
 Det va svårt att förstå att få navven att inte täcka högerfälltet när javaskriptet aktiverades men det löste jag genom att ändra bredden och padding.
 
 ## Vad ska du göra nästa gång?
-Jag är så gott som klar men det jag kan göra är att kanske lägga in en animation på hamburger menyn och lägga till en hover på hamburgerikonen.
+Jag är så gott som klar men det jag kan göra är att kanske lägga in en animation på hamburger menyn och lägga till en hover på hamburgerikonen om jag hinner.
+
+# 2018-05-24
+## Vad har jag gjort idag
+* Indenterat kod
+* Spelat in demonstrationsvideo
+
+## Vad har du lärt dig/vad va svårt?
+Eftersom jag i princip var klar stötte jag inte på några problem.
+
+## Vad ska du göra nästa gång?
+Jag är klar så det jag kan göra är att eventuellt minifya min css kod med minify.rb.
 
 
 
