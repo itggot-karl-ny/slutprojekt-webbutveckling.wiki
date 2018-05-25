@@ -180,4 +180,18 @@ Eftersom jag i princip var klar stötte jag inte på några problem.
 Jag är klar så det jag kan göra är att eventuellt minifya min css kod med minify.rb.
 
 
+# 2018-05-25
+## Vad har jag gjort idag
+* Minifyat min css fil med minify.rb som ligger i public mappen
+* Uppdateradt spritesheetet för mobil så att det inte finns ett margin mellan bilderna.
+* Optimerat mina sidor genom att inte länka bilderna i html dokumentet och sen använda display none. Nu har jag istället länkat bilderna som background-image och sen infogat ett nytt div så bilderna blir centrerade.
+* Tagit bort kommentarer
+
+## Vad har du lärt dig/vad va svårt?
+Det va svårt att förstå varför det bildades så många bilder hamnade i mobilversionen. Problemet var att det var en background och därför upptog det hela divven. Jag infogade då ett nytt div som låg i det ursprungliga divvet så måtten blev korrekta.
+
+## Vad ska du göra nästa gång?
+Jag är klar!
+
+
 
